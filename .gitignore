@@ -2,3 +2,4 @@ credentials.txt
 server.log
 .venv/
 __pycache__/
+temp_notes.txt
